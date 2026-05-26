@@ -1,0 +1,6 @@
+@apbd_cw8_git_s32959_HostAddress = http://localhost:5125
+
+GET {{apbd_cw8_git_s32959_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "apbd-cw8-git-s32959", "apbd-cw8-git-s32959\apbd-cw8-git-s32959.csproj", "{1A962750-DF73-44AF-B30C-6B51DB2482AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A962750-DF73-44AF-B30C-6B51DB2482AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A962750-DF73-44AF-B30C-6B51DB2482AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A962750-DF73-44AF-B30C-6B51DB2482AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A962750-DF73-44AF-B30C-6B51DB2482AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
